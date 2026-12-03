@@ -57,9 +57,9 @@
   </script>
 
   <!-- Retro-Modern Google Fonts -->
-  <link rel="preconnect" href="https://googleapis.com">
-  <link rel="preconnect" href="https://gstatic.com" crossorigin>
-  <link href="https://googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <style>
     :root {
@@ -131,23 +131,25 @@
     .brand-mark {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 10px;
       font-family: 'Fraunces', serif;
       font-weight: 700;
-      font-size: 1.35rem;
+      font-size: 1.4rem;
       color: var(--charcoal);
     }
 
-    .brand-mark img {
-      height: 52px;
-      width: auto;
-      object-fit: contain;
+    .brand-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background-color: var(--brass);
+      display: inline-block;
     }
 
     nav ul {
       display: flex;
       list-style: none;
-      gap: 28px;
+      gap: 24px;
       align-items: center;
     }
 
@@ -173,6 +175,7 @@
       border: 2px solid var(--teal);
       cursor: pointer;
       transition: all 0.2s ease;
+      text-align: center;
     }
 
     .btn:hover {
@@ -210,7 +213,7 @@
       background-color: var(--bg-card);
       border: 1px solid var(--brass);
       color: #7D5621;
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       font-weight: 700;
       letter-spacing: 0.06em;
       text-transform: uppercase;
@@ -220,12 +223,12 @@
     }
 
     .hero h1 {
-      font-size: clamp(2.2rem, 4vw, 3.25rem);
+      font-size: clamp(2.1rem, 4vw, 3.2rem);
       margin-bottom: 20px;
     }
 
     .hero p {
-      font-size: 1.12rem;
+      font-size: 1.1rem;
       color: var(--slate);
       margin-bottom: 32px;
       max-width: 560px;
@@ -241,32 +244,26 @@
       background: var(--bg-white);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 20px;
+      padding: 24px;
       box-shadow: 0 14px 34px rgba(37, 40, 42, 0.06);
       text-align: center;
-    }
-
-    .hero-logo-showcase {
-      max-width: 340px;
-      width: 100%;
-      margin: 0 auto 16px;
-      display: block;
     }
 
     .photo-frame {
       background-color: var(--bg-card);
       border: 1px dashed var(--brass);
       border-radius: 10px;
-      padding: 28px 20px;
+      padding: 48px 24px;
       color: var(--slate);
-      font-size: 0.92rem;
+      font-size: 0.95rem;
     }
 
-    .photo-frame img {
-      width: 100%;
-      height: auto;
-      border-radius: 8px;
+    .photo-frame strong {
       display: block;
+      font-family: 'Fraunces', serif;
+      font-size: 1.2rem;
+      color: var(--charcoal);
+      margin-bottom: 8px;
     }
 
     /* Sections */
@@ -323,273 +320,200 @@
       font-size: 0.96rem;
     }
 
-    /* Engineering Specs Split */
+    /* Engineering Specs */
     .specs-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 40px;
-      align-items: center;
-    }
-
-    .spec-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 20px;
-    }
-
-    .spec-item {
-      background: var(--bg-white);
-      border-left: 4px solid var(--teal);
-      padding: 18px 22px;
-      border-radius: 0 var(--radius) var(--radius) 0;
-      border-top: 1px solid var(--border);
-      border-right: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .spec-item strong {
-      display: block;
-      font-size: 1.05rem;
-      margin-bottom: 4px;
-      color: var(--charcoal);
-    }
-
-    .spec-item span {
-      color: var(--slate);
-      font-size: 0.94rem;
-    }
-
-    .tech-box {
-      background-color: var(--charcoal);
-      color: #F5F0E6;
-      padding: 36px;
-      border-radius: var(--radius);
-    }
-
-    .tech-box h3 {
-      color: #FFFFFF;
-      font-size: 1.5rem;
-      margin-bottom: 16px;
-    }
-
-    .tech-box p {
-      color: #D5CFC4;
-      margin-bottom: 20px;
-      font-size: 0.96rem;
-    }
-
-    .tech-table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 0.9rem;
-    }
-
-    .tech-table td {
-      padding: 10px 0;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-    }
-
-    .tech-table td:first-child {
-      color: var(--brass);
-      font-weight: 600;
-      width: 42%;
-    }
-
-    /* Beta Application Section */
-    .beta-grid {
-      display: grid;
-      grid-template-columns: 0.95fr 1.05fr;
-      gap: 40px;
       align-items: start;
     }
 
-    .audience-card {
-      background: var(--bg-card);
+    .spec-list {
+      background: var(--bg-white);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 24px;
+      padding: 28px;
+    }
+
+    .spec-row {
+      padding: 16px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .spec-row:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .spec-row:first-child {
+      padding-top: 0;
+    }
+
+    .spec-label {
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--brass);
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .spec-value {
+      font-weight: 600;
+      color: var(--charcoal);
+      font-size: 1rem;
+    }
+
+    /* Beta Form Box */
+    .beta-box {
+      background-color: var(--bg-white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 40px;
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    .form-group {
       margin-bottom: 20px;
     }
 
-    .audience-card h3 {
-      font-size: 1.2rem;
-      margin-bottom: 8px;
-      color: var(--teal-dark);
+    label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 6px;
+      font-size: 0.92rem;
     }
 
-    .logistics-note {
-      background: var(--bg-white);
+    input, select, textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background-color: var(--bg-cream);
+      font-family: inherit;
+      font-size: 1rem;
+      color: var(--charcoal);
+    }
 
-border: 1px solid var(--brass);
-border-radius: var(--radius);
-padding: 22px;
-font-size: 0.93rem;
-}
-.logistics-note ul {
-margin-left: 18px;
-margin-top: 8px;
-color: var(--slate);
-}
-.logistics-note li {
-margin-bottom: 6px;
-}
-/* Form */
-.beta-form {
-background: var(--bg-white);
-border: 1px solid var(--border);
-border-radius: var(--radius);
-padding: 34px;
-box-shadow: 0 10px 28px rgba(37, 40, 42, 0.05);
-}
-.form-group {
-margin-bottom: 18px;
-}
-.form-group label {
-display: block;
-font-weight: 600;
-font-size: 0.9rem;
-margin-bottom: 6px;
-}
-.form-group input,
-.form-group select,
-.form-group textarea {
-width: 100%;
-padding: 11px 14px;
-border: 1px solid var(--border);
-border-radius: 8px;
-font-family: inherit;
-font-size: 0.95rem;
-background-color: #FFFFFF;
-color: var(--charcoal);
-}
-.form-group input:focus,
-.form-group select:focus,
-.form-group textarea:focus {
-outline: none;
-border-color: var(--teal);
-}
-.checkbox-row {
-display: flex;
-align-items: flex-start;
-gap: 10px;
-font-size: 0.9rem;
-color: var(--slate);
-margin-bottom: 22px;
-}
-.checkbox-row input {
-width: auto;
-margin-top: 4px;
-}
-/* Creator & R&D Banner */
-.split-info {
-display: grid;
-grid-template-columns: 1fr 1fr;
-gap: 32px;
-}
-.info-panel {
-background: var(--bg-white);
-border: 1px solid var(--border);
-border-radius: var(--radius);
-padding: 32px;
-}
-.info-panel h3 {
-font-size: 1.4rem;
-margin-bottom: 12px;
-}
-.info-panel p {
-color: var(--slate);
-font-size: 0.96rem;
-}
-/* Footer */
-footer {
-background-color: var(--charcoal);
-color: #D5CFC4;
-padding: 48px 0 36px;
-font-size: 0.88rem;
-}
-.footer-top {
-display: flex;
-justify-content: space-between;
-align-items: center;
-flex-wrap: wrap;
-gap: 20px;
-padding-bottom: 24px;
-border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-margin-bottom: 24px;
-}
-.footer-brand {
-font-family: 'Fraunces', serif;
-font-size: 1.3rem;
-color: #FFFFFF;
-}
-.disclaimer {
-color: #A8A298;
-line-height: 1.6;
-max-width: 900px;
-}
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--teal);
+      background-color: #FFFFFF;
+    }
+
+    .disclaimer {
+      font-size: 0.84rem;
+      color: var(--slate);
+      background-color: var(--bg-card);
+      padding: 16px;
+      border-radius: 10px;
+      margin-top: 24px;
+    }
+
+    /* Footer */
+    footer {
+      padding: 44px 0;
+      text-align: center;
+      color: var(--slate);
+      font-size: 0.9rem;
+    }
+
+    /* Mobile / iPhone Responsiveness */
+Use code with caution.
 @media (max-width: 860px) {
 .hero-grid,
 .grid-3,
-.specs-grid,
-.beta-grid,
-.split-info {
+.specs-grid {
 grid-template-columns: 1fr;
 }
 nav ul {
+gap: 14px;
+}
+.hide-mobile {
 display: none;
 }
+.beta-box {
+padding: 26px 20px;
 }
-
+}
 
 
 Pulsarola
 
+• Experience
+• Engineering
+• Apply for Beta
+2026 Limited Beta Cohort
+Whole-body 40Hz resonance inside a classic recliner.
+Pulsarola pairs whisper-quiet 40Hz vibro-tactile engineering with the familiar comfort of a genuine La-Z-Boy Vail recliner—designed for deep evening unwinding without screens, apps, or complex menus.
+Request Beta Placement
+View Specifications
 
-* The Experience
-* Engineering
-* About & R&D
-* Apply for Beta
+Pulsarola Model 01
+Custom-retrofitted La-Z-Boy Vail Recliner
 
-Limited Engineering Beta Release
-Deep, Whole-Body 40Hz Resonance. Disguised as Your Favorite Recliner.
-
-Pulsarola integrates whisper-quiet 40Hz vibro-tactile engineering inside a genuine La-Z-Boy® Vail recliner—delivering effortless physical relaxation and restorative evening rest at home or in care lounges.
-Request a Beta Unit
-Explore the Engineering
-
-Genuine La-Z-Boy® Vail Integration
-
-All acoustic and vibro-tactile hardware is housed internally. Unplug the detachable 24V cord, and it functions purely as a plush living room recliner.
+(Replace this box with your chair photo once uploaded to GitHub)
 
 
+Tactile Calm, Zero Digital Friction
+Engineered to feel like a warm, steady acoustic hum throughout the frame—never harsh buzzing or distracting noise.
+Precision 40Hz Resonance
+Tuned specifically to the 40Hz gamma-range frequency, delivering even, low-amplitude vibro-tactile stimulation across the seat and backrest.
+Analog Tactile Controls
+No Wi-Fi, Bluetooth, or smartphone apps required. Simply wind the 60-minute commercial mechanical spring timer and dial in your preferred intensity.
+Genuine La-Z-Boy Comfort
+Built into a brand-new La-Z-Boy Vail recliner so it looks, feels, and reclines like heirloom living room furniture—not clinical equipment.
+Hardware & Safety
+Built for quiet reliability and low-voltage safety.
+Every Pulsarola unit is custom-retrofitted with isolated acoustic transducers, dedicated fuse protection, and a detachable external power supply for peace of mind in home and assisted-living environments.
+Inquire About Specifications
+Base Furniture
+Genuine La-Z-Boy Vail Recliner
 
 
-Comfort First. Technology Invisible.
+Operating Frequency
+40Hz Gamma-Range Vibro-Tactile Resonance
 
-Most wellness hardware feels clinical, rigid, or complicated. Pulsarola is built around a simple premise: the best relaxation routine is one you look forward to sitting in every day.
-Familiar La-Z-Boy® Comfort
 
-Retrofitted into genuine, earth-toned La-Z-Boy® Vail recliners. There are no straps, headsets, or intimidating frames—just sit back, recline, and unwind.
-Whisper-Quiet Dampening
+User Controls
+Left-mounted 60-minute mechanical spring timer & limited-range intensity dial
 
-Engineered with internal harmonic dampening so the 40Hz resonance is felt deeply through the body without rattling the room. Even at upper settings, you can hold a normal conversation easily.
-Restorative Evening Rest
 
-Gentle, whole-body 40Hz gamma-range vibrations help release physical tension, supporting a calm wind-down routine and deeper, more restful sleep.
+Power & Safety
+External 24V DC power brick, fuse-protected circuitry, detachable cord
 
-Engineered for Simplicity & Safety
 
-No smartphone apps, Wi-Fi pairing, or confusing digital menus. Every Pulsarola chair features intuitive, tactile controls mounted cleanly on the left side panel.
+Acoustic Profile
+Whisper-quiet mechanical isolation for bedroom or lounge use
 
-* 
-Technical Specifications
 
-Every unit is hand-fitted, harmonically tested, and safety-checked before leaving the workshop.
+Apply for the 2026 Beta Cohort
+We are placing an initial small-batch run with home wellness users, assisted-living lounges, and independent researchers.
+Full Name
+Email Address
+Intended Setting
+Personal / Home Relaxation
+Assisted Living / Memory Care Lounge
+Independent Researcher / Clinician
 
-Base Platform	La-Z-Boy® Vail Recliner
-Target Frequency	40Hz Vibro-Tactile Resonance
-Acoustic Profile	Harmonic-dampened; conversational volume at max output
-Session Timer	Commercial mechanical spring timer (up to 60 min)
-Power Input	Detachable 24V DC brick, fuse-protected
-Control Location	Left exterior panel (from seated perspective)
+Location & Notes (City/State)
+Submit Beta Inquiry
+Wellness Notice: Pulsarola is a consumer relaxation and comfort product. It is not a medical device and is not intended to diagnose, treat, cure, or prevent any disease or medical condition.
+
+
+Pulsarola © 2026. All rights reserved.
+Precision 40Hz Vibro-Tactile Relaxation Furniture
+
+### Quick iPhone GitHub Steps to Replace It
+1. Open your repository in the **GitHub app** (or Safari) on your iPhone and tap **`index.html`**.
+2. Tap the **pencil icon** (Edit) in the top right.
+3. Select all the old incomplete code, delete it, and **paste** the full code above.
+4. Tap **Commit changes** (top right), wait ~60 seconds for GitHub Pages to rebuild, and refresh `pulsarola.com`.
+
+<FollowUp>
+Once you commit this and verify the page loads, let me know if you'd like help:
+* **Adding your logo and chair photos** into the GitHub repository
+* **Connecting a form service** (like Formspree) so beta applications submit cleanly without opening the user's Mail app
+* **Tweaking any wording, colors, or specs**
+</FollowUp>
